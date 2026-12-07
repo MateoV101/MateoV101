@@ -1,6 +1,6 @@
 <img src="banner.png" width="100%" alt="Mateo Valenzuela, offensive security engineer, ex-DFIR, working on AI agents for security. ShadowSync 1.0.0, out now.">
 
-I'm Mateo, an offensive security engineer from Argentina. I came from detection engineering and DFIR, and before that game-server hack detection, so I've worked both sides. I write Go and Python, and lately I build agentic AI tooling for security work, starting with ShadowSync.
+I'm Mateo, an offensive security engineer from Argentina. I came from detection engineering and DFIR, so I've worked both sides. I write Go and Python, and lately I build agentic AI tooling for security work, starting with ShadowSync.
 
 ## ShadowSync
 
@@ -35,7 +35,7 @@ Issues are welcome. A personal project with no support commitment, source-availa
 
 Offensive security · detection engineering and DFIR · agentic AI for security · Go and Python · self-hosted services
 
-Bug bounty on [HackerOne](https://hackerone.com/mateov?type=user), with resolved reports for programs such as Yelp and PlayStation.
+Bug bounty on [HackerOne](https://hackerone.com/mateov?type=user), with resolved reports for programs such as Amazon, Yelp and PlayStation.
 
 ## Get in touch
 
