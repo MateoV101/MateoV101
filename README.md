@@ -35,7 +35,7 @@ Issues are welcome. A personal project with no support commitment, source-availa
 
 Offensive security · detection engineering and DFIR · agentic AI for security · Go and Python · self-hosted services
 
-Bug bounty on [HackerOne](https://hackerone.com/mateov?type=user), with resolved reports for programs such as Amazon, Yelp and PlayStation.
+Bug bounty on [HackerOne](https://hackerone.com/mateov?type=user).
 
 ## Get in touch
 
